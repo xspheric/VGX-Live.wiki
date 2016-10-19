@@ -1,1 +1,1 @@
-Welcome to the VGX Live Player/Controller wiki!
+Welcome to the **VGX Live Player/Controller** wiki!
